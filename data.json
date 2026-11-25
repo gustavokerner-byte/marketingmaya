@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-24T21:03:25.472Z",
+    "last_updated": "2026-11-25T20:25:15.092Z",
     "account_id": "17841480695293760",
     "account_name": "MayaApp CDC (mayaapp.cdc)"
   },
@@ -135,21 +135,10 @@
     "2026-11-21": 885,
     "2026-11-22": 885,
     "2026-11-23": 892,
-    "2026-11-24": 894
+    "2026-11-24": 894,
+    "2026-11-25": 894
   },
   "daily_metrics": [
-    {
-      "date": "2026-08-26",
-      "reach": 70,
-      "likes": 0,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "total_interactions": 0,
-      "views": 166,
-      "accounts_engaged": 0,
-      "new_followers": 0
-    },
     {
       "date": "2026-08-27",
       "reach": 125,
@@ -1217,6 +1206,18 @@
       "views": 860,
       "accounts_engaged": 1,
       "new_followers": 4
+    },
+    {
+      "date": "2026-11-24",
+      "reach": 38,
+      "likes": 1,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "total_interactions": 1,
+      "views": 737,
+      "accounts_engaged": 1,
+      "new_followers": 3
     }
   ],
   "posts": [
@@ -1225,7 +1226,7 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "A roleta girou no Brás! 🎡\n\nForam +100 brindes distribuídos e 10 air fryers entregues para quem se cadastrou na MayaApp. \n\nUm dia inteiro no Circuito de Compras do Brás, com prêmio na mesa e muita conversa boa com os lojistas.\n\nE além do prêmio, deu pra mostrar de perto o que a MayaApp faz pela loja: foto profissional, descrição pronta e catálogo pra mandar no WhatsApp na hora.\n\nE se você perdeu essa, vai ter mais. Fica de olho aqui que a gente avisa quando a roleta voltar. 👀\n\nMarca aquele lojista que não pode perder a próxima. 👇\n\n#MayaApp #CircuitoDeCompras #Bras #ModaAtacado",
       "permalink": "https://www.instagram.com/p/DcjMFcVlVnX/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/782876235_17878506117689844_8327971345656540352_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nvZABzIue2gQ7kNvwF8agHD&_nc_oc=Adowz5u7SOONiZLbueYJOMUUBXX2DVWSCTI6gyl3g-TEaJwxJ-A05rP29bQ2FGL7DRo&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2qLz9r61E3IIgpae-2OqNQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQSHt1riKnTYQ6CvC7i7WmPurkpSp_BhP0urvB5sYew24Q&oe=6B0BCD40",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/782876235_17878506117689844_8327971345656540352_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nvZABzIue2gQ7kNvwGdAGcq&_nc_oc=AdrB0YjwPd1S0mXQIWseGbTVa6Shd0etEV6TaHdMGP_Unh5ogWXMd8b20UXmJpdj-JM&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=npFj2EUH-Pi2qzs9q5dsNg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQSGCDjqDmu3tmaq5K4meckIu_CmGG4FfRWu0EKCKI3tUQ&oe=6B0D1EC0",
       "metrics": {
         "reach": 161,
         "engagement": 33,
@@ -1242,13 +1243,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "3.000 créditos pra você. 3.000 pro lojista que você indicar.\n\nÉ só isso mesmo. Você compartilha seu convite, ele se cadastra, os dois recebem.\n\nSem limite de indicações. Cada lojista novo é mais crédito na sua conta.\n\nSeu convite já está no app \n\nDesliza o carrossel e descubra como compartilhar! 💜",
       "permalink": "https://www.instagram.com/p/Dcl-qSGFRHM/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/787366233_17878684158689844_7142881082725068205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_LnScf_71LMQ7kNvwGOdW2s&_nc_oc=AdqVT57zXchommf3bGyCfE7KNWtL6J1jCJ6GEAxy1v8nl2WnXtxgT0e4QvIYAMhJ4Dg&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2qLz9r61E3IIgpae-2OqNQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQT5ZoCFKuVCCaQx07eAM9Mp41JXwtNG7uMec6tVnoEBsw&oe=6B0BBC95",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/787366233_17878684158689844_7142881082725068205_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_LnScf_71LMQ7kNvwEhBX5A&_nc_oc=AdopFD3vlXlCosef7DNm_C5TWTwV70jzDUWviCpinDXJ1umJ3s7yR3nvvaD11X6OqGM&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=npFj2EUH-Pi2qzs9q5dsNg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQefOe8zm3fu0YWnCsYiYe-OmnCVdU4zbJ2V7hgjx0W7A&oe=6B0D0E15",
       "metrics": {
-        "reach": 1716,
+        "reach": 1723,
         "engagement": 22,
         "saves": 3,
         "shares": 1,
-        "views": 3357,
+        "views": 3364,
         "likes": 18,
         "comments": 0,
         "follows": 1
@@ -1259,7 +1260,7 @@
       "type": "REELS",
       "caption": "A MayaApp CDC passou no SBT Brasil. 📺\n\nNa sexta, o SBT exibiu uma matéria sobre inteligência artificial para empreendedores e a MayaApp CDC entrou como um dos casos. \n\nAndré Seibel, CEO do @circuitodecomprasofc , apresentou o projeto, e a @curini.beachfit mostrou como usa o app na rotina da loja: foto de produto pronta, catálogo em ordem, menos tempo perdido.\n\nVer a tecnologia que a gente construiu chegando na tela de milhões de brasileiros é motivo de orgulho. E é só o começo. 🚀\n\n#MayaAppCDC #CircuitoDeCompras #InteligenciaArtificial #VarejoDeModa",
       "permalink": "https://www.instagram.com/reel/DctbJtlAPrU/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQOYx_lp7awVg8EHe-QqjFD72RsTZUnCKiZCW6nTJvgYcDXErVWg2hx9je2thZz4Q185nBPP5SRMI_wu2E_vqzKS1RtUCG8dMYVpckQ.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=CY8X1pSeDGIQ7kNvwE-P-RX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0OTAwODY0Nzk3ODg2NSwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=642d8d72193a9b30&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNTQ2NEFDQUE2QUQyNTg2QjU1NkM4NjJDQzFDRkZCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NEVGRDExOUY4NkU0QjQ0Q0JBOEY0QTJCQTdFRDk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi_aG9q4TdAxUCKAJDMywXQGQO6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=2qLz9r61E3IIgpae-2OqNQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UiQHO1p-3E8I1VpdgZXG5uWrRepnM2651jxAtO5t2RFtm6hmq8JSyRo5QVAagnSj8pKukKpIIzaYQG5zrDMworb_8DPj28472HgH5ljWX2XFKUqyTthaEfqBEh2aRK0q7fJ1&oh=00_AQQQuU4Qtpxpam1zMLVPSJBdBQacFRQRvcXBCT_qrR5x9g&oe=6B07CED1",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQOYx_lp7awVg8EHe-QqjFD72RsTZUnCKiZCW6nTJvgYcDXErVWg2hx9je2thZz4Q185nBPP5SRMI_wu2E_vqzKS1RtUCG8dMYVpckQ.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=Cb3riHd4REkQ7kNvwHBwl0C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0OTAwODY0Nzk3ODg2NSwiYXNzZXRfYWdlX2RheXMiOjg2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=642d8d72193a9b30&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNTQ2NEFDQUE2QUQyNTg2QjU1NkM4NjJDQzFDRkZCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NEVGRDExOUY4NkU0QjQ0Q0JBOEY0QTJCQTdFRDk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbi_aG9q4TdAxUCKAJDMywXQGQO6XjU_fQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=npFj2EUH-Pi2qzs9q5dsNg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UuHZWvVmAmReqJBknEQgRrAz2ydzz08FRd1t7-lj4Tes6hVwFmPFEY6JJZvS-gO9PPtWRrzHU2pBBtN5bEcuyDRnTHjB0n1BTbZg0Wy0gDTxIvvpbKDRD8fVyfTgTHB74QHd&oh=00_AQQMOLWRlVSMdw6dWWIyLTS9tuaak5_FA5w5oK4bq1Kw3Q&oe=6B092051",
       "metrics": {
         "reach": 414,
         "engagement": 57,
@@ -1276,13 +1277,13 @@
       "type": "REELS",
       "caption": "Do cabide pro catálogo em minutos. ⚡\n\nA MayaApp CDC transforma a foto do celular em imagem profissional, organiza sua coleção e deixa tudo pronto pra postar e vender.\n\nQuem vende no Circuito de Compras já sabe: tempo é peça na araras. 🛍️",
       "permalink": "https://www.instagram.com/reel/Ddb1v5pAIMq/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/814629395_17881735044689844_5087998258479940943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qteafFA9hAYQ7kNvwF62RJK&_nc_oc=AdrvTrWibK3ew-CE2ZpBdIg3Jv8XXRgt0U1yKY5bNn5kAuVLrJjL-Vg2gdU4iCf8wMU&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2qLz9r61E3IIgpae-2OqNQ&_nc_tpa=Q5bMBQJNhQ2oaKTZS4g4rHaVgo3nU_DXYMWQI5Wv8sPOQ_iGje61SaquayV39RPcavh6VQfBzf1pJBeukQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQQMYdgXH1U9gyNC8LGaK7kgUWlxUwqaDTjzbYkJJ6W8Cw&oe=6B0BE2DE",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/814629395_17881735044689844_5087998258479940943_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=qteafFA9hAYQ7kNvwGv88-r&_nc_oc=AdoHDjM23ig6AiQYMR7IE2rE4dAtoZGUzPKnyT6m6lCzAHcyTUHHD2pNuvwXF71EfU8&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=npFj2EUH-Pi2qzs9q5dsNg&_nc_tpa=Q5bMBQJHFS4zqM-OrCf0VVqz-d76P5LBb-52TVdvcnAM6kaTNLf2Nzpqxe3U6H08pPAUW5xu6Mw_txjjng&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQTYYtdmclm3vCFALcFng5ok5bOypIcADDngW9VKgu5kig&oe=6B0CFC1E",
       "metrics": {
-        "reach": 3206,
+        "reach": 3211,
         "engagement": 57,
         "saves": 3,
         "shares": 4,
-        "views": 4554,
+        "views": 4557,
         "likes": 48,
         "comments": 2,
         "follows": null
@@ -1293,7 +1294,7 @@
       "type": "REELS",
       "caption": "Cadastrar produto na MayaApp é mais rápido do que você imagina 👀📲\n\nNeste vídeo a gente mostra o passo a passo: tira a foto da peça, escolhe o estilo, e a MayaApp cuida do resto. Seu produto fica pronto para vender, com imagem profissional e cadastro organizado.\n\nSalva este post pra consultar depois e manda pra aquela lojista que ainda cadastra tudo na mão 💜",
       "permalink": "https://www.instagram.com/reel/DdpNX4ORK0N/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/817455447_17882474862689844_3342761392793078551_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=1S-6BZWPEzoQ7kNvwEK_Dgn&_nc_oc=Ado_OG5VW-AQ_l6BMqShtk-moNUXnkxbg6yKyBDW20mFUh8xPLhkn05n6skIoYsNZfw&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=2qLz9r61E3IIgpae-2OqNQ&_nc_tpa=Q5bMBQKR-Dys-xKyny37Tz32SLImU_c4fP52vi_VnYNkjrXq1qeuyToEfipM_yQ6hEpQ7zQqcRFBJr5gxg&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQRnhTZQSsapXyn7vwLmqlEEuaY9VVX8q3Wwrls8CcNyVw&oe=6B0BDE82",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/817455447_17882474862689844_3342761392793078551_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=zbtAQwizjDwQ7kNvwGe-lle&_nc_oc=Adp1uz6bXSevVppYneKikbm7isqlmCNGfZldOIZ47NAhnIt2sJWRzyYtJz2nkoTDw2s&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=npFj2EUH-Pi2qzs9q5dsNg&_nc_tpa=Q5bMBQKo3SjjGOW_9NANHqRkMjdOCEpGBqsaAXDg-ks95Z7KBwCaWJNpekOLbZhOu8zrMXDCwgcVBm1rmw&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQRH_pEZWIB4oB-yiE3nX6xKR3Ye-PashNhvy8mGrf0oBQ&oe=6B0D3002",
       "metrics": {
         "reach": 950,
         "engagement": 25,
@@ -1310,13 +1311,13 @@
       "type": "REELS",
       "caption": "A Roleta da Sorte da MayaApp foi um sucesso!\n\nForam +100 brindes distribuídos para quem se cadastrou na MayaApp e girou a roleta com a gente. 💜\n\nObrigado a cada lojista que parou, conheceu a plataforma e deu o primeiro passo para digitalizar o seu negócio. Isso é só o começo: agora vocês têm na mão uma ferramenta completa para mostrar seus produtos, vender mais e crescer junto com o Circuito.\n\nAinda não se cadastrou? O link está na bio. 👆\n\nNinguém mais vende sozinho. ✨\n\n#MayaApp #CircuitoDeCompras #Brás #modanobrás",
       "permalink": "https://www.instagram.com/reel/Dd2K148g44g/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO42YbfP2K6IJlMAYnwk9wSmFYCw0YcQKtNVX1_292T4z9SIuHJifTUXEP-xIZJPsgDOZD6-H3-SwNX8x4525L5_aQDuRFDlHegd6c.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=50_wf9bY6rEQ7kNvwHaeCch&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI4NjkzNTEzNzEyMzc1NiwiYXNzZXRfYWdlX2RheXMiOjU2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=63e7839df8d16dc3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DN0QxOTE1NDQxRUM0NjY0OENGM0MwOTg4QTdDMDkzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYzNUJERkZENEZGNzQ4QTdCRkEwRDNFOTM4MjU5MERFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY9pP7vZ3JBBUCKAJDMywXQEh2JN0vGqAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=xySDXUWcsd_4snUi3nGeYw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQSB-sn6ZgZFNOtABPtfGDPPrJ_s8YlGUaEh1XcQqCR2QA&oe=6B07D3AB",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQO42YbfP2K6IJlMAYnwk9wSmFYCw0YcQKtNVX1_292T4z9SIuHJifTUXEP-xIZJPsgDOZD6-H3-SwNX8x4525L5_aQDuRFDlHegd6c.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=6mhfadodX2IQ7kNvwGCjon2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI4NjkzNTEzNzEyMzc1NiwiYXNzZXRfYWdlX2RheXMiOjU3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=63e7839df8d16dc3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DN0QxOTE1NDQxRUM0NjY0OENGM0MwOTg4QTdDMDkzMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYzNUJERkZENEZGNzQ4QTdCRkEwRDNFOTM4MjU5MERFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY9pP7vZ3JBBUCKAJDMywXQEh2JN0vGqAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=fSgVL2luFn98dV40ccjgrQ&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQQCd8ovh15_GItLa0PCYRPZ9zODPRUPUjFg9v3IvFN9mg&oe=6B09252B",
       "metrics": {
-        "reach": 2132,
+        "reach": 2135,
         "engagement": 39,
         "saves": 0,
         "shares": 1,
-        "views": 2711,
+        "views": 2716,
         "likes": 35,
         "comments": 0,
         "follows": null
@@ -1327,13 +1328,13 @@
       "type": "IMAGE",
       "caption": "Mulheres que fazem o Brás acontecer: esse post é pra vocês. 💜🎀\n\nVocês abrem a loja cedo, atendem, fotografam, divulgam, vendem e ainda cuidam de todo mundo. \n\nNeste Outubro Rosa, a MayaApp quer lembrar que cuidar de quem cuida de tudo também é prioridade.\n\nE esse carinho não ficou só aqui no feed: teve ação especial da MayaApp no Circuito de Compras. Em breve a gente mostra como foi. Fica de olho! 👀💜\n\nNinguém mais vende sozinho. E ninguém precisa se cuidar sozinha.\n\n#OutubroRosa #MayaApp #CDC #Brás #MulheresEmpreendedoras",
       "permalink": "https://www.instagram.com/p/DfDPIf9vCxa/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/870481618_17887908201689844_2236450509398816883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5jbyrlJeL78Q7kNvwEekMJm&_nc_oc=AdqMfF_k1kNr6K7oFTNRM5w7VA2e6OtELPIwJJMM9vt2ogSk0fwtUs92mjSMWkCYKAA&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=JzzhQrwWo4lbvG0RRoak4w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQSg5pPsd-JI-kKqZgTv4fJyxBTqFG3HM0mQ8s4YAa4j7A&oe=6B0BE762",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/870481618_17887908201689844_2236450509398816883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XDZKH4TdN6MQ7kNvwFvqvZg&_nc_oc=AdqDPRX6zNmb7JxG-0oQdGBXMfEE7A7Gtco1gloBRrY-cPSqgqetoyz-rs7cMKAxDZg&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=NL7_fLBss7siyb8X86PmDA&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQSNQmZ-1RBCvSoC3uhDpNpGwZKiW2Rmp6mL8ooinyVsow&oe=6B0D00A2",
       "metrics": {
         "reach": 82,
         "engagement": 11,
         "saves": 0,
         "shares": 1,
-        "views": 199,
+        "views": 204,
         "likes": 9,
         "comments": 1,
         "follows": null
@@ -1344,13 +1345,13 @@
       "type": "REELS",
       "caption": "Que dia incrível no Circuito Fashion Brás! 💜\n\nFoi uma alegria estar ao lado do Circuito de Compras e mostrar, ao vivo, como a MayaApp transforma a rotina do lojista: fotos profissionais dos seus produtos e catálogo pronto direto do celular, com inteligência artificial.\n\nObrigado a todos que interagiram com a gente , testaram o app e saíram com uma nova forma de vender. 🚀\n\nAinda não conhece? Baixe a MayaApp e comece hoje mesmo.\n\n#MayaApp #FashionBras #CircuitoDeCompras #ModaBrás #VarejoDeModa",
       "permalink": "https://www.instagram.com/reel/DfkSPx1gK0T/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsJIdDFgW-qRCjKNXmGfJLs0oq7_MJvSPMGlFcIu_sLoX6LpWPga9MZg89mygt0b18jtXKsu5QU9XW08t6G0ss80PZtdVr4pG9R1E.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=IkA7lvUPi8MQ7kNvwFCyhEW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQyMzk5MDYyOTg5Nzc4MywiYXNzZXRfYWdlX2RheXMiOjE0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b3c31925d0783c1d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQkZCRUNDNkJCQkI0N0VDODFBMzYzMTg2Q0IxNjlBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzMUU0QzQ2MzI1NDQ4RUZCQkU5MUY5OTI0NERDMjIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu2MT6lMeHBRUCKAJDMywXQEnMan752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JzzhQrwWo4lbvG0RRoak4w&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQRk20DET6sDA1AKJtptnQhbW0Q8olMiiGbs2Zq0ibB5SQ&oe=6B07D96D",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsJIdDFgW-qRCjKNXmGfJLs0oq7_MJvSPMGlFcIu_sLoX6LpWPga9MZg89mygt0b18jtXKsu5QU9XW08t6G0ss80PZtdVr4pG9R1E.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=IkA7lvUPi8MQ7kNvwGL6nEp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQyMzk5MDYyOTg5Nzc4MywiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b3c31925d0783c1d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQkZCRUNDNkJCQkI0N0VDODFBMzYzMTg2Q0IxNjlBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzMUU0QzQ2MzI1NDQ4RUZCQkU5MUY5OTI0NERDMjIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu2MT6lMeHBRUCKAJDMywXQEnMan752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=NL7_fLBss7siyb8X86PmDA&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQSsB8dmL-TVUtpIu4deG_Jgyf353cL5IGIHUssBcnJcuQ&oe=6B092AED",
       "metrics": {
-        "reach": 1518,
+        "reach": 1545,
         "engagement": 35,
         "saves": 1,
         "shares": 3,
-        "views": 2103,
+        "views": 2133,
         "likes": 28,
         "comments": 2,
         "follows": null
@@ -1362,7 +1363,7 @@
     "gender": [
       {
         "name": "F",
-        "size": 643
+        "size": 646
       },
       {
         "name": "M",
@@ -1380,19 +1381,19 @@
       },
       {
         "name": "18-24",
-        "size": 32
+        "size": 33
       },
       {
         "name": "25-34",
-        "size": 193
+        "size": 192
       },
       {
         "name": "35-44",
-        "size": 322
+        "size": 325
       },
       {
         "name": "45-54",
-        "size": 235
+        "size": 236
       },
       {
         "name": "55-64",
@@ -1400,13 +1401,13 @@
       },
       {
         "name": "65+",
-        "size": 16
+        "size": 15
       }
     ],
     "cities": [
       {
         "name": "São Paulo, São Paulo (state)",
-        "size": 217
+        "size": 216
       },
       {
         "name": "Rio de Janeiro, Rio de Janeiro (state)",
@@ -1433,12 +1434,12 @@
         "size": 10
       },
       {
-        "name": "Nova Iguaçu, Rio de Janeiro (state)",
+        "name": "Itaquaquecetuba, São Paulo (state)",
         "size": 9
       },
       {
-        "name": "Itaquaquecetuba, São Paulo (state)",
-        "size": 8
+        "name": "Nova Iguaçu, Rio de Janeiro (state)",
+        "size": 9
       },
       {
         "name": "Curitiba, Paraná",
@@ -1448,7 +1449,7 @@
     "countries": [
       {
         "name": "BR",
-        "size": 873
+        "size": 876
       },
       {
         "name": "PT",
@@ -1471,11 +1472,11 @@
         "size": 1
       },
       {
-        "name": "ID",
+        "name": "CN",
         "size": 1
       },
       {
-        "name": "CN",
+        "name": "ID",
         "size": 1
       },
       {
@@ -1483,7 +1484,7 @@
         "size": 1
       },
       {
-        "name": "ES",
+        "name": "AO",
         "size": 1
       }
     ],
