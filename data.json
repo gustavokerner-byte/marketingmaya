@@ -1,11 +1,11 @@
 {
   "meta": {
-    "last_updated": "2026-12-29T18:40:55.409Z",
+    "last_updated": "2026-12-30T23:04:35.280Z",
     "account_id": "17841480695293760",
     "account_name": "MayaApp CDC (mayaapp.cdc)"
   },
   "account": {
-    "followers_count": 932,
+    "followers_count": 938,
     "follows_count": 159,
     "media_count": 98
   },
@@ -167,21 +167,10 @@
     "2026-12-26": 926,
     "2026-12-27": 928,
     "2026-12-28": 930,
-    "2026-12-29": 932
+    "2026-12-29": 932,
+    "2026-12-30": 938
   },
   "daily_metrics": [
-    {
-      "date": "2026-09-30",
-      "reach": 232,
-      "likes": 5,
-      "comments": 0,
-      "saves": 0,
-      "shares": 1,
-      "total_interactions": 7,
-      "views": 509,
-      "accounts_engaged": 5,
-      "new_followers": 0
-    },
     {
       "date": "2026-10-01",
       "reach": 164,
@@ -1249,6 +1238,18 @@
       "views": 4218,
       "accounts_engaged": 38,
       "new_followers": 3
+    },
+    {
+      "date": "2026-12-29",
+      "reach": 2190,
+      "likes": 12,
+      "comments": 2,
+      "saves": 4,
+      "shares": 1,
+      "total_interactions": 20,
+      "views": 3454,
+      "accounts_engaged": 18,
+      "new_followers": 4
     }
   ],
   "posts": [
@@ -1257,7 +1258,7 @@
       "type": "IMAGE",
       "caption": "Mulheres que fazem o Brás acontecer: esse post é pra vocês. 💜🎀\n\nVocês abrem a loja cedo, atendem, fotografam, divulgam, vendem e ainda cuidam de todo mundo. \n\nNeste Outubro Rosa, a MayaApp quer lembrar que cuidar de quem cuida de tudo também é prioridade.\n\nE esse carinho não ficou só aqui no feed: teve ação especial da MayaApp no Circuito de Compras. Em breve a gente mostra como foi. Fica de olho! 👀💜\n\nNinguém mais vende sozinho. E ninguém precisa se cuidar sozinha.\n\n#OutubroRosa #MayaApp #CDC #Brás #MulheresEmpreendedoras",
       "permalink": "https://www.instagram.com/p/DfDPIf9vCxa/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/870481618_17887908201689844_2236450509398816883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=t2sFF1Gpc-YQ7kNvwFyxgPU&_nc_oc=AdpS9xnqaPBgSddLvXBiQoG6CE8nU7-uNdPCMjaYjbqpYHmG5oCa-sJXigosYje8Jmo&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=8-_FB6U7pzNuVUcHztequg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZkF9r4TMtzHo9flT9M_-8Wak5d_TE755yJ5mlxJkVxAA&oe=6B39D3A2",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/870481618_17887908201689844_2236450509398816883_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=t2sFF1Gpc-YQ7kNvwF30eFE&_nc_oc=AdqTC1oOcZjHCOS1IjA2hzK1rYhNVDLiZs_XL6ZpqqrlPWQn_zaGehYjqsU9pGzlIy4&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=rB5Yj7JZuhgbWjdlFtfEfA&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQZoW5YlssAevFU90MrgzdOBVYAwp_mwhTkqrHgdhdJ15w&oe=6B3B5D62",
       "metrics": {
         "reach": 90,
         "engagement": 11,
@@ -1274,13 +1275,13 @@
       "type": "REELS",
       "caption": "Que dia incrível no Circuito Fashion Brás! 💜\n\nFoi uma alegria estar ao lado do Circuito de Compras e mostrar, ao vivo, como a MayaApp transforma a rotina do lojista: fotos profissionais dos seus produtos e catálogo pronto direto do celular, com inteligência artificial.\n\nObrigado a todos que interagiram com a gente , testaram o app e saíram com uma nova forma de vender. 🚀\n\nAinda não conhece? Baixe a MayaApp e comece hoje mesmo.\n\n#MayaApp #FashionBras #CircuitoDeCompras #ModaBrás #VarejoDeModa",
       "permalink": "https://www.instagram.com/reel/DfkSPx1gK0T/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsJIdDFgW-qRCjKNXmGfJLs0oq7_MJvSPMGlFcIu_sLoX6LpWPga9MZg89mygt0b18jtXKsu5QU9XW08t6G0ss80PZtdVr4pG9R1E.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=sRSCrF4jOgYQ7kNvwFVAM4d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQyMzk5MDYyOTg5Nzc4MywiYXNzZXRfYWdlX2RheXMiOjQ5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b3c31925d0783c1d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQkZCRUNDNkJCQkI0N0VDODFBMzYzMTg2Q0IxNjlBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzMUU0QzQ2MzI1NDQ4RUZCQkU5MUY5OTI0NERDMjIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu2MT6lMeHBRUCKAJDMywXQEnMan752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IeLVkObNPKeKMaGxV1NLlw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOJwkyh6mI5KjWfPEyPKV4qvdXgC1kSs60JoYjM3i2ETordmdoJsqxK40bjsBZMfUXyf8A2MbGHHbSHHE6QUNCmVAq49NyIIYCpKP0DU5AkAwpwDTsRN_h0yaP2e2dwtcBxT&oh=00_AQabzbZKycYXF6t5djW82hIVxjavejiEfV8QIaKGCLlU_A&oe=6B35C5AD",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsJIdDFgW-qRCjKNXmGfJLs0oq7_MJvSPMGlFcIu_sLoX6LpWPga9MZg89mygt0b18jtXKsu5QU9XW08t6G0ss80PZtdVr4pG9R1E.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=sRSCrF4jOgYQ7kNvwGhYEQZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQyMzk5MDYyOTg5Nzc4MywiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b3c31925d0783c1d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQkZCRUNDNkJCQkI0N0VDODFBMzYzMTg2Q0IxNjlBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzMUU0QzQ2MzI1NDQ4RUZCQkU5MUY5OTI0NERDMjIyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbu2MT6lMeHBRUCKAJDMywXQEnMan752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nnqmyVgnH5to9eWTpXEr8g&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCIKtHrDAMYIk1uDrpVWrgXgreucJPE1XYhARGfFj0pmzc1VblaGjyADfAYmCqmbfzcP_yOrgqDkL7NsYb9_a4hbWeCbBb3gvWfwMwmcl0WVhsiufIYLBEYr3QJrWoBJcBP0&oh=00_AQY91A7uA6YwW4lkWxXErKxbqsa5Eu7g9EHoFuylELEoag&oe=6B3787AD",
       "metrics": {
-        "reach": 2310,
+        "reach": 2335,
         "engagement": 40,
         "saves": 2,
         "shares": 3,
-        "views": 3029,
+        "views": 3039,
         "likes": 32,
         "comments": 2,
         "follows": null
@@ -1291,13 +1292,13 @@
       "type": "REELS",
       "caption": "Black Friday no Circuito de Compras foi com a MayaApp! 🛍️\n\nHoje a gente passou pelos corredores distribuindo sacolas e revistas com as promoções exclusivas para assinantes MayaApp.\n\nNão encontrou a gente hoje? Calma: segunda-feira tem mais! 👀\n\nFica de olho e garanta a sua.\n\n#MayaApp #BlackFriday #CircuitoDeCompras #ModaAtacado #Brás",
       "permalink": "https://www.instagram.com/reel/DgQiCkcBYyu/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPcJplqkHoyddevzhfw2PKlBspBA8eBYr35-QouT2ewBaqioHIMAf8Yc06DUysvurqO0hmRSUCLQIbphWOEEIkCSDAaCEv8B8TUpos.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=NKTAc-mqnF8Q7kNvwEXffXQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjAyNTk1ODQzNzQ0MywiYXNzZXRfYWdlX2RheXMiOjMxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e26277174a6d7bc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRTc0RjNDN0UwMTk0MEQ1OThCMkYxMkU5OEYzODg4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI2NEZGOTU2QjNERjQwQzM4MDNDMTY1MDZBM0JENTJGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyZ251KqHBBUCKAJDMywXQCEAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IeLVkObNPKeKMaGxV1NLlw&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJHGhp2zRe1DT0TU-6-jbJT363n_lWI25mUjQjEMdCVW1pqtxLf97rErcY778VFmvFiby30M-mUqvJ_g9nw0GhUPlOZhuVw7KwnyG6ZviUeW6B5NAz78kGy34zPk_COUoYKz&oh=00_AQa50pQNkpxGj0LjZMDQTFN3Smf7FHRRQQKkewRvFB0zsg&oe=6B35C392",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPcJplqkHoyddevzhfw2PKlBspBA8eBYr35-QouT2ewBaqioHIMAf8Yc06DUysvurqO0hmRSUCLQIbphWOEEIkCSDAaCEv8B8TUpos.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=NKTAc-mqnF8Q7kNvwFtXFsy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0MjAyNTk1ODQzNzQ0MywiYXNzZXRfYWdlX2RheXMiOjMzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e26277174a6d7bc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FRTc0RjNDN0UwMTk0MEQ1OThCMkYxMkU5OEYzODg4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI2NEZGOTU2QjNERjQwQzM4MDNDMTY1MDZBM0JENTJGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGyZ251KqHBBUCKAJDMywXQCEAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nnqmyVgnH5to9eWTpXEr8g&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ_RSs9KkGaY59rbAT_ypOzE0AcsyQ8XufHI4n_oxG9DCQuGWsGHahsQ68zJ5yEuYxUscSkRCHs5B2bYGOG4lLO5DQPsCVlwN92hnHi_hgh2QC9aXJtbioIelRE1I3NnpNvD&oh=00_AQbMXhxErvfgMIzmRwt7GYtYUeLgdGIjpAxvgIx9Bodi2g&oe=6B378592",
       "metrics": {
-        "reach": 184,
+        "reach": 186,
         "engagement": 23,
         "saves": 1,
         "shares": 0,
-        "views": 370,
+        "views": 372,
         "likes": 17,
         "comments": 3,
         "follows": null
@@ -1308,13 +1309,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "E se os protagonistas do jogo mais esperado do ano se vestissem no Brás? 🎮🔥\n\nA gente fez o teste com quatro marcas que já estão na MayaApp:\n\n👟 @curini.beachfit no modo treino\n👗 @bahamodas para chegar chegando\n🧥 @savasjeans pronto para qualquer missão\n🖤 @fourblackfaith dominando o rolê\n\nMissão cumprida, look aprovado. ✅\n\nSua marca pode ser a próxima fase. Com a MayaApp, você coloca sua loja no jogo e ninguém mais vende sozinho.\n\n👉 Link na bio para começar.\n\n#MayaApp #Brás #ModaBrás #ModaAtacado #gtavi",
       "permalink": "https://www.instagram.com/p/Dgirw0NlQXG/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/943668383_17893266948689844_7007402317622752595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i_dmg05OlJEQ7kNvwFCBqYL&_nc_oc=AdqXKqw1FubGlfzttQ8gw3Ia3O1X3zO3JXdeSc3MpmyjYgKraWJsmKCknIFkQER4W3o&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=vzHsFS-rt_spsTa_QAz4SQ&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbtufjbWzwMC0G4X5LV9b9eYTTzTyc5OFH_C7G8bMu45A&oe=6B39CB32",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/943668383_17893266948689844_7007402317622752595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i_dmg05OlJEQ7kNvwEmlZxh&_nc_oc=Adpcwdnn8yDEI7dwzMdQpBNZ10R--Itj5MsJCbyh_nOHqsKYc70l6eBZG5yfEkbmmOA&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=1QOsD3PgSiu5atr02IfZkg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbjy6wU5vrpFkevoZNYNAj7icEvAnIaRf-rBFAuNWGDfA&oe=6B3B54F2",
       "metrics": {
-        "reach": 675,
+        "reach": 682,
         "engagement": 19,
         "saves": 0,
         "shares": 2,
-        "views": 1952,
+        "views": 1963,
         "likes": 16,
         "comments": 1,
         "follows": null
@@ -1325,13 +1326,13 @@
       "type": "REELS",
       "caption": "Sua cliente não compra só a roupa: ela compra o sonho de usar. 🌴🎉🏡\n\nCom a MayaApp CDC, você fotografa a peça e a MayaApp cria fotos lindas na praia, na festa ou em casa, numa conversa de chat.\n\nE ainda publica no Mercado Livre direto pelo app, em segundos.\n\nEscolha o seu melhor produto e faça o teste. E fica de olho: dia 8 tem novidade grande para os lojistas do Circuito! 👀\n\nApp Store e Google Play\n\n#Brás #CircuitoDeCompras #ModaAtacado #LojistaDoBrás #MayaAppCDC",
       "permalink": "https://www.instagram.com/reel/DgnouqsAFRD/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNzJTcc50vIWm1t-J-7Ip7nUdhrrwB-kNGxvgL72i0UwsW7CToqUpiZcUHmMELecNuhBTGlE3qR3tWdkJMno-UBQUN5Ei5Ph5xfF0I.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=QiXfUoXZNjUQ7kNvwH204BE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5OTUwNzk5NTk4MDU4MCwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=260cf19a30337105&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CMzEwOEJCNUQxNzk0RTQ4QTYyNjMzNjI5MDc2OEYyNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ0QjgyNDY4OUY2NTQyQkFBM0EzNDkwQTVBMzFEN0YzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIzIuAx7yhBBUCKAJDMywXQEOAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VGRFopc13gQqwJrfhUH1vOTDujfFDYpj6ZQvjXPy2uFuTBFvm_3iW0714QRFcgytD4lDvLwXtKuUwsIlYBVbh5MHAKHKbgeM-nn-ayJhUPZfCCIV1KjvmFs54BMHYRhCXv02&oh=00_AQboWDr5ShX5kjiCobZ9T4utZsy95mjFYrStG0zfDym9eA&oe=6B35D3A4",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNzJTcc50vIWm1t-J-7Ip7nUdhrrwB-kNGxvgL72i0UwsW7CToqUpiZcUHmMELecNuhBTGlE3qR3tWdkJMno-UBQUN5Ei5Ph5xfF0I.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=QiXfUoXZNjUQ7kNvwElu5ZX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5OTUwNzk5NTk4MDU4MCwiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=260cf19a30337105&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CMzEwOEJCNUQxNzk0RTQ4QTYyNjMzNjI5MDc2OEYyNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ0QjgyNDY4OUY2NTQyQkFBM0EzNDkwQTVBMzFEN0YzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIzIuAx7yhBBUCKAJDMywXQEOAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLSSSdH6244Pr30rg0yNK9VMD1NgdLPXKl3LjNP4mBZP8BQviU8XQ5JgL-GEV5gvGBNuBnD5gHmkS7wI6lRUVBLrc1xihbD1jCLWvn97fbT11IOveI4pnRt8fkIJUolYWATZ&oh=00_AQZEuPZ3B4WvToernm53Sh0i8p0PIzi-OcDNG4KFkPQtTw&oe=6B375D64",
       "metrics": {
-        "reach": 143,
+        "reach": 144,
         "engagement": 9,
         "saves": 0,
         "shares": 2,
-        "views": 210,
+        "views": 211,
         "likes": 7,
         "comments": 0,
         "follows": null
@@ -1342,13 +1343,13 @@
       "type": "IMAGE",
       "caption": "Você é meu convidado. 💜\n\nTerça-feira, 08/12, o dia começa cedo no CDC, e a MayaApp vai estar lá desde a madrugada.\n\n🌙 Chegou de excursão antes de o sol nascer? Já tem ativação te esperando.\n☀️ Vem de manhã? Tem surpresa para você também.\n\nQuem chega cedo, ganha primeiro. 🎁\n\nMarca aqui quem vai com você e salva este post para não esquecer.\n\n📍 Circuito de Compras, Brás\n📅 Terça, 08/12, desde a madrugada\n\nNinguém mais vende sozinho.\n\n#MayaApp #Brás #CircuitoDeCompras #ModaBrás #modaatacado",
       "permalink": "https://www.instagram.com/p/DgpfI3LleMH/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/941328379_17893267866689844_2339836045243782867_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CksupPSpkvEQ7kNvwEFkZvK&_nc_oc=AdovLIhTFpfNofLtI0N0Ksn4W-4M6hj8PHiLQ32DH1msIzS2uc0DHkX5TcVh2akKBMA&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQao3gJGm4_tGS1XC30lg21hZb58U7Hvk2Tt6rJl9nfvLw&oe=6B39BDFD",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/941328379_17893267866689844_2339836045243782867_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=YI0G3njpwvwQ7kNvwHCJDhD&_nc_oc=AdocjAWLLjVM75n-i_-6_aWh2IqLE9X7U8VEal1JUoPg0PjgoP3vp99HLnH-SnKUTSg&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaLS4J0LXpivWroE-m6ErNN4fs0HQv9-dVM_8OmnJVqHg&oe=6B3B47BD",
       "metrics": {
-        "reach": 175,
+        "reach": 176,
         "engagement": 19,
         "saves": 0,
         "shares": 0,
-        "views": 341,
+        "views": 342,
         "likes": 17,
         "comments": 1,
         "follows": null
@@ -1359,13 +1360,13 @@
       "type": "REELS",
       "caption": "Vem comprar no Brás neste fim de ano? 🛍️\n\nA MayaApp CDC está preparando uma surpresa para quem compra no Circuito. 🎁\n\nAmanhã, dia 8, chega uma novidade que vai deixar tudo mais bonito e fácil de escolher. Baixe agora e fique ligada! 💜\n\nwww.mayaapp.com.br · App Store e Google Play\n\n#Brás #CircuitoDeCompras #Revendedora #ComprasNoBrás #MayaAppCDC",
       "permalink": "https://www.instagram.com/reel/DgqIWreh5wy/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQPMUG6rvLYdzE3uGe8sHk8fOrViSI6944n6CM3Q7LvMou548D18MgtCFLudxAx9HbHeDLHh8hGXsIREOYYCuifwMA34LqsK19pOdHU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=YRnxKxSSCVcQ7kNvwGMOeyp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk0MzkyNzIyNjk4MTI4NywiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=94c9468804fbe64d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENDgwNDdGMDI5QkY0NUYzOUQ3RkQ5MjRGRDc1ODA4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUxODE2RDM0OTc4NDQwRDY5Q0FGNUNGMDYzNDFGQkM4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO7qq9uv_zBhUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VHif6s-tP3KyelOgrSA1LW7QrnQaenr207xgUAbqBMyI1b4FDPiQFdzW9emJ8teF5TRsKd4wOAoxOb2T6XFljQS-ojuxCUKyxMUaWeBKE-uX8d7Ehg2veq07w27D1d3l7VUq&oh=00_AQZVtFyfuzuxsFJbCnZjl0Q7fcwvBlNI5BbUoPPwLriYjA&oe=6B35F052",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQPMUG6rvLYdzE3uGe8sHk8fOrViSI6944n6CM3Q7LvMou548D18MgtCFLudxAx9HbHeDLHh8hGXsIREOYYCuifwMA34LqsK19pOdHU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=9AGcwYt7ctMQ7kNvwHWGR6V&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk0MzkyNzIyNjk4MTI4NywiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=94c9468804fbe64d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENDgwNDdGMDI5QkY0NUYzOUQ3RkQ5MjRGRDc1ODA4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUxODE2RDM0OTc4NDQwRDY5Q0FGNUNGMDYzNDFGQkM4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO7qq9uv_zBhUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCCrLB-vz06LyxZRdfjash3N2LU5T_dUhVe3q239scDGR6jfb07YXtxrHp0IjdW72Wxsiu0BZquij_ncGLAiLVpDxwOlJPMFLUKNdRg_VDei1nHHxIUBGDELTHZKtkSx-hOy&oh=00_AQYcGZ3Rm4LGyOPgXAEi2SSh0j3lyB9eLfV_sRKBfyrAtQ&oe=6B377A12",
       "metrics": {
-        "reach": 237,
+        "reach": 239,
         "engagement": 20,
         "saves": 1,
         "shares": 3,
-        "views": 387,
+        "views": 388,
         "likes": 15,
         "comments": 1,
         "follows": null
@@ -1376,13 +1377,13 @@
       "type": "REELS",
       "caption": "🚀 CHEGOU A VITRINE DA MAYAAPP CDC!\n\nLojista do Circuito de Compras, agora seus produtos têm um lugar para ser vistos por quem compra no Brás.\n\n✨ Você publica pelo app e a MayaApp trata cada foto, com cenário bonito e detalhe caprichado\n\n💜 0% de comissão sobre as suas vendas\n\n📸 Cada foto do dia a dia vai enchendo a sua vitrine\n\nPublique hoje os seus primeiros itens!\n\nwww.mayaapp.com.br · App Store e Google Play\n\n#Brás #CircuitoDeCompras #LojistaDoBrás #VitrineMayaApp #MayaAppCDC",
       "permalink": "https://www.instagram.com/reel/DgstMDch2eT/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMQ-2q5D0BKXZwJOKzK1WXD34Y1GqEu4-IIjWyvc6mXilLlDmMVrxuuZR-9IP-zoq-bUJyQlInjprPVzh541N_eYmM8SHu44tEtg0A.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=w4Xu1JXpIUMQ7kNvwFdZHln&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgwMjk5MTUxNTg1MTMyLCJhc3NldF9hZ2VfZGF5cyI6MjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5c351b5e3d4af6b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTdCQTZBM0RCODM0ODdEQjYyN0RGQjQzOEVDNEFCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCOEE1OTA4RUNGNDQ5NzNBOThEMDMxMEYyMDczQTRDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYvaHr9eS9AxUCKAJDMywXQEGAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJc8SxwoLX4A4cievulOsLEJVR-dsUI_TYX6YW6JNnk8ABUvx8ajcOeddfgDSyXcrjDdqvAAnq7FpXpYklKndgT5WK2LPv_Vysxo4P95-hAT1JEH_-8Z56_0ADBm0LaPDJ7c&oh=00_AQYSqlkiRLYAReNW-TBaaLKlm-S1aE-UM2zrDkvSbRlnwA&oe=6B35F281",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMQ-2q5D0BKXZwJOKzK1WXD34Y1GqEu4-IIjWyvc6mXilLlDmMVrxuuZR-9IP-zoq-bUJyQlInjprPVzh541N_eYmM8SHu44tEtg0A.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=A6SJyy39tTkQ7kNvwGeLcSK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTgwMjk5MTUxNTg1MTMyLCJhc3NldF9hZ2VfZGF5cyI6MjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5c351b5e3d4af6b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTdCQTZBM0RCODM0ODdEQjYyN0RGQjQzOEVDNEFCQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCOEE1OTA4RUNGNDQ5NzNBOThEMDMxMEYyMDczQTRDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbYvaHr9eS9AxUCKAJDMywXQEGAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCZRWY86ZdKvIo9D8xC_ng-j_RaaisIWp-CSu9wcOA50Nf5I5H1LKy_Shm9iQZs1aqKQO_nSnZxN5Ys_wC2GzPcx4uZE6JPE-wiAv26xlkNPqsXnshSmPp2PIS9a5YP_SP09&oh=00_AQY1jI9aiYVQphB273cOg7UfsKbgfrOX8W3d_LtN4e_CyQ&oe=6B377C41",
       "metrics": {
-        "reach": 121,
+        "reach": 123,
         "engagement": 11,
         "saves": 1,
         "shares": 2,
-        "views": 183,
+        "views": 185,
         "likes": 8,
         "comments": 0,
         "follows": null
@@ -1393,13 +1394,13 @@
       "type": "REELS",
       "caption": "Revendedora, já pensou ver cada peça do jeito que a sua cliente sonha? 💭\n\nNa Vitrine da MayaApp CDC, os produtos das lojas do Circuito de Compras aparecem em fotos bonitas, na praia, na festa ou em casa.\n\nEscolha melhor cada item, salve o que gostou e fale direto com a loja. 🛍️\n\nwww.mayaapp.com.br · App Store e Google Play\n\n#Brás #CircuitoDeCompras #Revendedora #ModaAtacado #MayaAppCDC",
       "permalink": "https://www.instagram.com/reel/DgqIYfVhygd/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNJrCFGjPwrF5BOZo2CbWepnUL0zdaUg4_JOhFPeYI8EDC_b_1vOUkyVNLdyuex5EIW-kTGJ3bYdGBzCuHMSjn4BIXOGEzNLg8rOtM.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=h5_TJQpV1OgQ7kNvwEiRj8O&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ3MDIxMTE3MTIwMzQ1MywiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3b0cd9f55af0682&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BOTVFQUI2MzZDMEU0NzYzQjVFRUZBMzBDN0VBQUQzRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JCMjc5QkIzOTA0MDQzNDM4MEU5NTYwQjA4MEVGNzMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb65dXpxsmcBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOzCUdKW4XdaG-3xwc7JU3VVVETa68lTYb8Dk3CgDP5WLrTXNzHd0tSsSFuEcHEg9YX3m66oqGjIbtyCZPi8B6ubUAdf1R6Albe9pD7InuJdRrPanyBqCMmX6MVL3lCT1NPN&oh=00_AQbyRQcaFCmbk7eXizDMddXxtcN_NjCeJ7Mi6qJsS0Dh0w&oe=6B35F419",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNJrCFGjPwrF5BOZo2CbWepnUL0zdaUg4_JOhFPeYI8EDC_b_1vOUkyVNLdyuex5EIW-kTGJ3bYdGBzCuHMSjn4BIXOGEzNLg8rOtM.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=h5_TJQpV1OgQ7kNvwF6I5oy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ3MDIxMTE3MTIwMzQ1MywiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3b0cd9f55af0682&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BOTVFQUI2MzZDMEU0NzYzQjVFRUZBMzBDN0VBQUQzRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JCMjc5QkIzOTA0MDQzNDM4MEU5NTYwQjA4MEVGNzMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb65dXpxsmcBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKZSke9-uji5mhA_H2jvjRuu69PV5C_TZzQq8fgkj31Y3zGvB7JpOFOHHoduUHKLHB-AS1Tek8Amo9g4w-xcsEABnjayD4sEM7n9qYxD9uuSub6Ex6PZLt7aOPkJTL8fyq_S&oh=00_AQaSctWpwcxvMtAXXXxMpikWAYaGlrzju1JutkynxvvLjA&oe=6B377DD9",
       "metrics": {
-        "reach": 50,
+        "reach": 52,
         "engagement": 7,
         "saves": 0,
         "shares": 0,
-        "views": 78,
+        "views": 80,
         "likes": 6,
         "comments": 0,
         "follows": null
@@ -1410,13 +1411,13 @@
       "type": "REELS",
       "caption": "Tudo o que a sua loja precisa para vender mais, em um lugar só. 💜\n\nCom a MayaApp você:\n📸 Tira a foto no box e ela vira foto profissional\n✍️ Recebe título e descrição prontos para cada peça\n📒 Monta seu catálogo digital em minutos\n💬 Manda o link e vende pelo WhatsApp\n🛍️ Coloca suas peças na Vitrine, na frente de quem compra\n\nSem estúdio, sem fotógrafo, direto do seu celular.\n\nNinguém mais vende sozinho.\n\n👉 Link na bio para começar.",
       "permalink": "https://www.instagram.com/reel/DgxbSMDB9Pn/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNX4EMhFRUQgRMoXgJ2fKRgQdpfFGuoiTa7cmvlSBGIM9iNK9AUfjSTbnkm-NazpfAwrD7VrGpZwJ23kVlXLofGaGpqIZeG4aVm3gA.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=EJzWpcyhcPYQ7kNvwEBOiW-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA1MDYyNTM4ODA2MzEyOCwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=624f2772767c7404&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQjE0MkZCNjU3QzI0NThCQkJGMDM1MkMyOEM2MUI4M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU3MUQ1OUJDNEQ5MTQ1RTE5QkQ2QTMzMjA1QzgwMjNBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawpuGQueLdAxUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOJWFgLXkbcmL3z1wfG38JX1K7NT4TDLgIS694nmlCpMGQ-ou6irmd1uBpgVIF5nfx2FdASB5NTUdNbrZP74LPjs10IaGhaC9NIIQNFSOAI3dZpWzMsON8OIXdL0Ubsi8Nmb&oh=00_AQZbsMJjHG1_l0u_UE0iEBDCMUSRFmkj3NjgLBm70Z_kvA&oe=6B35CB53",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNX4EMhFRUQgRMoXgJ2fKRgQdpfFGuoiTa7cmvlSBGIM9iNK9AUfjSTbnkm-NazpfAwrD7VrGpZwJ23kVlXLofGaGpqIZeG4aVm3gA.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=EJzWpcyhcPYQ7kNvwEkU1hR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA1MDYyNTM4ODA2MzEyOCwiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=624f2772767c7404&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQjE0MkZCNjU3QzI0NThCQkJGMDM1MkMyOEM2MUI4M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU3MUQ1OUJDNEQ5MTQ1RTE5QkQ2QTMzMjA1QzgwMjNBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawpuGQueLdAxUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VO-RWMXJRX3R1owpCU9uLfqgNvSnWm9rgEB3zLmcsJiD2z72xI-Wu-6giqkzPUoOiqz1gCpOa-VVBr8GE6LlOFbhh_dsigoNeVJq91aOjj6obN_vRBXqhR50i12xgNv4ZJkH&oh=00_AQbxMH34yHfADSdUw3UsdsV8L6FhwbclRCIl97qXdBRqkQ&oe=6B375513",
       "metrics": {
-        "reach": 107,
+        "reach": 109,
         "engagement": 13,
         "saves": 0,
         "shares": 0,
-        "views": 160,
+        "views": 162,
         "likes": 11,
         "comments": 0,
         "follows": null
@@ -1427,13 +1428,13 @@
       "type": "REELS",
       "caption": "Foto profissional, descrição, catálogo, WhatsApp e Vitrine. Tudo no seu celular. 📱💜\n\nA MayaApp é a sua loja trabalhando por você, até quando o box está fechado.\n\nQual dessas funções você usaria primeiro? Conta aqui 👇\n\nNinguém mais vende sozinho.",
       "permalink": "https://www.instagram.com/reel/Dg0G5SThy_S/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQOrsBW6DnxjMAlscHKg2G_GpnVQhu66JKMSDeVSU6j37E8xRgjvpgFYvjYVIy0cGLO8s6dRjTkGeYT63nVmWrxpCtIc5_AxcMQ4Ads.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=zhhfRSKjl0oQ7kNvwHs3bca&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2NzkzODAyOTI2NjMxNiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ad5adf4d1326b454&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GREIyN0EyOEEwMDk0QkI4QjMzQjc5NUUxQTY3QTY2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk5QjAyQTI1MTJBQzQ2MEVCMUVENTIxMDZEMDhDOUE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYltW1-I6TBBUCKAJDMywXQDsAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLnNcFIJl1lPBLX7JcJmuKnGze-eOtwMiqyIhZzp6fRmbr9DNPIxoAKaZxCODqqy1hHMh02xa6W8v0rJs4PlnzGsSP4ZEl9NKzY1LX4903f90jNCvJoppHk_UN0Rx6gdhJKE&oh=00_AQb5P1vSQKVpoS4Sv--4xATDBfRRn5uOMJW5ArPGrGDuEg&oe=6B35EC15",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQOrsBW6DnxjMAlscHKg2G_GpnVQhu66JKMSDeVSU6j37E8xRgjvpgFYvjYVIy0cGLO8s6dRjTkGeYT63nVmWrxpCtIc5_AxcMQ4Ads.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=zhhfRSKjl0oQ7kNvwEEz03s&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2NzkzODAyOTI2NjMxNiwiYXNzZXRfYWdlX2RheXMiOjI0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ad5adf4d1326b454&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GREIyN0EyOEEwMDk0QkI4QjMzQjc5NUUxQTY3QTY2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk5QjAyQTI1MTJBQzQ2MEVCMUVENTIxMDZEMDhDOUE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYltW1-I6TBBUCKAJDMywXQDsAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VHcCE3ZhZot9Ydr1iPVWqVIp6uo2nEAW1HRAViI_Q63Sj7FiHcAEZAkpsfnalk5MiXQh7bPBdKHffHlgj8YexyK4gJyIUjwygblIXlSawKjq74tpCChCU3R72GbKWG5WncTt&oh=00_AQYy5uBWXkPQaRFn7oyNaU0ak_sfoHyheeCy27dtG3E_EA&oe=6B3775D5",
       "metrics": {
-        "reach": 692,
+        "reach": 697,
         "engagement": 8,
         "saves": 0,
         "shares": 2,
-        "views": 822,
+        "views": 825,
         "likes": 5,
         "comments": 0,
         "follows": null
@@ -1444,13 +1445,13 @@
       "type": "IMAGE",
       "caption": "São mais de 2.000 lojistas que escolheram digitalizar o negócio, mostrar seus produtos com cara profissional e vender mais, dentro e fora da loja.\n\nO Brás já vende com a MayaApp.\n\nObrigado a cada lojista que confiou na gente. Isso aqui é só o começo.\n\nAinda não está na MayaApp? Sua loja é a próxima. 👉 Cadastre sua loja pelo link na bio.\n\nNinguém mais vende sozinho.\n\n#MayaApp #MayaAppCDC #CircuitoDeCompras #Brás #ModaBrás",
       "permalink": "https://www.instagram.com/p/Dg-2sAhkuFe/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/928837452_122136687512883601_3556583002298723595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CInbE6XOX_sQ7kNvwEKjMLB&_nc_oc=Adrdy0ZVnLL_07-z_EBf-n1syle-TKiUr20-JI-RRgKe2_zbndq30NwZvMhNi39voc0&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQaSKpXL8yJmgJiwsSyK_m3f3L29AyQu_Qgfain4tx9ixA&oe=6B39BA79",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/928837452_122136687512883601_3556583002298723595_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=g-RXzyNhEDQQ7kNvwGOkKc_&_nc_oc=AdoT9RKv9ThW5z6ip7tAOi4AHW2lTe0ybue5L6X6jR-62F-CHkNif_NTpHfrh-peKiE&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlAhUKLDwVChUCAAAA&oh=00_AQYV1JyvzAIAH7M568wWRE3WtTB301Kl_WKtf-dEZ9a4-w&oe=6B3B7C79",
       "metrics": {
-        "reach": 1580,
+        "reach": 1617,
         "engagement": 19,
         "saves": 1,
         "shares": 0,
-        "views": 2532,
+        "views": 2574,
         "likes": 16,
         "comments": 0,
         "follows": null
@@ -1461,14 +1462,14 @@
       "type": "REELS",
       "caption": "Imagina sua cliente virando o ano na praia, toda de branco, linda na foto da meia-noite. Tecido texturizado e top cortininha. E o detalhe? Pingente metálico no centro. É atacado direto da Fanny, com mais modelos de moda praia pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Fanny no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/fanny/p/eabc58a7-220a-4925-8a36-367fa9c61302\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/reel/Dg-_6GGivc8/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNzeYCgE49GRTNfultfAGmBkK6aII3mC-S9la5ABuUh_hdTVopBO9qxyMsZy4hnF5N9BB-Ik3o8hHY6pb1uAnSr--dKmUTVVgxviDY.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=VtilpR7p-eIQ7kNvwHY0cpu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ2MzE5MTU2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=22baea57173706d0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NEYyMEQxODcwNTI0M0UzQTY3MjRGNkJENjI1OUVGM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDQjI3NjI4NzlCRDRBNkFBNUU1QUY3NEZFRDlGMDc5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo3cSr1cTJPxUCKAJDMywXQDsAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VAnRSKgQJy3yAMyp-NSyP_pLDMo732hvaiNpUXCcMOvaAGUsitQIEfBRuR6ocoyzHyWJP-cmSMQc9_ZmOsZHJffRVR26NF3CMeJZnXLrM-95xzlbbC-Bv4MqfzoaEIHF0HQN&oh=00_AQYoEoANtdpxDdA3plJ8kgYusLPNea3vjZJlpVp3xnUWnA&oe=6B35F780",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNzeYCgE49GRTNfultfAGmBkK6aII3mC-S9la5ABuUh_hdTVopBO9qxyMsZy4hnF5N9BB-Ik3o8hHY6pb1uAnSr--dKmUTVVgxviDY.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=VtilpR7p-eIQ7kNvwEGYuF-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ2MzE5MTU2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=22baea57173706d0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NEYyMEQxODcwNTI0M0UzQTY3MjRGNkJENjI1OUVGM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDQjI3NjI4NzlCRDRBNkFBNUU1QUY3NEZFRDlGMDc5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo3cSr1cTJPxUCKAJDMywXQDsAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKs8_STcUUMDcpnGdgfeEBlhddz9Kc62rCsCHqxrVG9Ho-5iRfc13wIk2noICUVv8dTSmXF4rmtLYv2srAq_ANIJebv7Lz-39-W04wHyfP0YKlnxTO8drVoR4yzUMrp5pYHl&oh=00_AQaS92I7BQPRsgC99q9qjbhUcZWDPAUKdpcI7ko4d-wlLg&oe=6B378140",
       "metrics": {
-        "reach": 426,
-        "engagement": 24,
+        "reach": 449,
+        "engagement": 25,
         "saves": 4,
         "shares": 1,
-        "views": 622,
-        "likes": 16,
+        "views": 658,
+        "likes": 17,
         "comments": 2,
         "follows": null
       }
@@ -1478,13 +1479,13 @@
       "type": "REELS",
       "caption": "Imagina sua cliente treinando de manhã e indo pro café no mesmo look, linda e confortável. Cintura transpassada e acabamento branco contrastante. E o detalhe? Rosa clarinho. É atacado direto da Curini Beach, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Curini Beach no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/curinibeach/p/d75f9f9e-d78f-401d-9a04-75a5b137a072\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/reel/Dg_NqOjCNuG/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5ByRl1ppWK5UgnKzkuDSYNIpV9A4SzYR9giu37zt-HMf1zsJczU1XP0wGrjLMB1Lb6t3W1P-b15wRveZOHWHJG3E4YHKIAZdlYuI.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=gvJleH6X_owQ7kNvwFZuyR_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ2NDE0MTA2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ecc1063221d8cd58&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81M0NEMEJGN0ZEQUQ0OTg0QjhGQkQ1OTVFRkZEQTI2NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3NzFBNjRBQ0JEOTRDQ0JBNDBDNUY1MzM2NzFDRDNEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACborNaKnMXJPxUCKAJDMywXQDqAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMnnHUVo28Cx6uczFpDUgzviqNt5GzyjN_djunZWzjHy3IcEG0dbDjohkgFUn5ltQrdkaNt_Efl_nEZ07mvh8Arxzc8yGUIsl_zPzXowE9wc1o5cweI8hpAW9GAww_XLDY9l&oh=00_AQZYlI32bdCuULX9dGLAAXUWCQU4xcAz-uhM3mzuc80Kjg&oe=6B35D165",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5ByRl1ppWK5UgnKzkuDSYNIpV9A4SzYR9giu37zt-HMf1zsJczU1XP0wGrjLMB1Lb6t3W1P-b15wRveZOHWHJG3E4YHKIAZdlYuI.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=gvJleH6X_owQ7kNvwGBc2Wr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ2NDE0MTA2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=ecc1063221d8cd58&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81M0NEMEJGN0ZEQUQ0OTg0QjhGQkQ1OTVFRkZEQTI2NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3NzFBNjRBQ0JEOTRDQ0JBNDBDNUY1MzM2NzFDRDNEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACborNaKnMXJPxUCKAJDMywXQDqAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMIqGyl7DAWStfcSqgCq3KSZgBPbg8KJN5oVZHtwnNV3In2vSqfKtQFUnjjbee7LK8D-jgCGjz5_KP_40KiEL3u9KdiuYIviRND0TifIHaOfpZ_2e9y9An7_U4kAck2MdehO&oh=00_AQaSbDOKcZwApHDXjFxaASYZMnnmflLVb5Uz_bs76-wy_w&oe=6B375B25",
       "metrics": {
-        "reach": 82,
+        "reach": 89,
         "engagement": 10,
         "saves": 0,
         "shares": 0,
-        "views": 133,
+        "views": 136,
         "likes": 8,
         "comments": 2,
         "follows": null
@@ -1495,13 +1496,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente virando o ano na praia, toda de branco, linda na foto da meia-noite. Tecido texturizado e top cortininha. E o detalhe? Pingente metálico no centro. É atacado direto da Fanny, com mais modelos de moda praia pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Fanny no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/fanny/p/eabc58a7-220a-4925-8a36-367fa9c61302\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/p/DhA-4YOFlIY/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t39.30808-6/961465295_122136685364883601_2891736723580765147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7oAaK4uVjB4Q7kNvwFcNrLO&_nc_oc=Adp-gvCo0TwAd-8Skr0ywKwOYaE00YYNIn9FGXIjj3OHkIFU3jnnYMGVEewc-xyCUG4&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQakUyiDa0o3JofZIXWDlqUx8m1oyg-9hSKUXo9zxaK2xQ&oe=6B39DC68",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t39.30808-6/961465295_122136685364883601_2891736723580765147_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PWPn1z3wjkEQ7kNvwFkW9ED&_nc_oc=Adp4-0oxkLK1y9BLfPH9pkwlEXIBlcTY8eeDd6Fu4DcEAQqXnH3YrRBBUkf5lzfW0Ls&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb7XgsDUd-txMe6NcfTSYDAci1kVCdciaViMWXv8u5lnw&oe=6B3B6628",
       "metrics": {
-        "reach": 353,
+        "reach": 372,
         "engagement": 14,
         "saves": 1,
         "shares": 0,
-        "views": 814,
+        "views": 860,
         "likes": 12,
         "comments": 0,
         "follows": null
@@ -1512,13 +1513,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente treinando de manhã e indo pro café no mesmo look, linda e confortável. Cintura transpassada e acabamento branco contrastante. E o detalhe? Rosa clarinho. É atacado direto da Curini Beach, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Curini Beach no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/curinibeach/p/d75f9f9e-d78f-401d-9a04-75a5b137a072\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/p/DhBoFXugubC/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/962064804_122136686096883601_2641076458508019617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=UGXQLFboV34Q7kNvwEsm2fz&_nc_oc=AdphiF_GyGS1h_u4nW0sXM-oh1FlbId-Q60WEnl-Tm5JZ3W2eVXWFts67dEH9y1EGNk&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZHZjGbpC1_0ocD_p_V1xUJYjrJAA-gw1P9aJfjWBLVdw&oe=6B39E435",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/962064804_122136686096883601_2641076458508019617_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=dI4ZDHyarD4Q7kNvwHSufYI&_nc_oc=AdqAlFqrkRMi6rqwGpOTHRHz9fsEHwQ5knPnX7roONBSFHT_Nzu2v0P6iyZa9jiD19o&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbwRQjGJZr8fQ8FQn_-ZrbxfsUuLgMtuZsXA_nS3ecsYA&oe=6B3B6DF5",
       "metrics": {
-        "reach": 55,
+        "reach": 56,
         "engagement": 10,
         "saves": 0,
         "shares": 0,
-        "views": 142,
+        "views": 143,
         "likes": 8,
         "comments": 2,
         "follows": null
@@ -1529,13 +1530,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina o seu cliente chegando no rolê de sábado com a peça que todo mundo quer. Estampa frontal discreta e aplicação vertical nas costas. E o detalhe? Gola careca. É atacado direto da Four Black, com mais modelos streetwear pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Four Black no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/fourblack/p/fbb72c5b-8a1a-438f-9e06-daafc729df94\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/p/DhDjrbkjXNi/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/961468718_122136712208883601_6639054501443834563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=F34J7s_Wn1wQ7kNvwHDc5Zv&_nc_oc=Adpcn-Ur_1mdRwMuWPNpzNTKznwS4k3hTBcLIiSRuY0ZJk1yN5XLi3ZhRXFHuMPtFG0&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQarnE1v2Zq3jnPd5hsv9VWxSQaLX7XtVFI73WWZwDDp5w&oe=6B39E942",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t39.30808-6/961468718_122136712208883601_6639054501443834563_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LAqItx8cuNUQ7kNvwGOmMyH&_nc_oc=Adp78kHXdqGUNgWQhbsziOS-D-mbhISulnMRxr5no767qfWrsVK0mfpZmsMOBduMPvQ&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbFwvApO-fEayYlvfyQjW-1HF5YhWMPoFiFDBy5Js5Jiw&oe=6B3B7302",
       "metrics": {
-        "reach": 333,
+        "reach": 352,
         "engagement": 39,
         "saves": 1,
         "shares": 26,
-        "views": 716,
+        "views": 750,
         "likes": 9,
         "comments": 0,
         "follows": null
@@ -1546,13 +1547,13 @@
       "type": "REELS",
       "caption": "Imagina o seu cliente chegando no rolê de sábado com a peça que todo mundo quer. Estampa frontal discreta e aplicação vertical nas costas. E o detalhe? Gola careca. É atacado direto da Four Black, com mais modelos streetwear pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Four Black no WhatsApp. Conteúdo feito com IA: fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nVeja a peça na Vitrine MayaApp: https://loja.mayaapp.com.br/fourblack/p/fbb72c5b-8a1a-438f-9e06-daafc729df94\n\nLojista? Publique na Vitrine e concorra à campanha da semana.\n\n#feitocomIA",
       "permalink": "https://www.instagram.com/reel/DhEJcrnjk3_/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNJX-IzzKgWV6DdOqoBVgcj0650Jvm1xoE0LCpN0Y2HiJe8qrFWccx-v1D3mOFhawV8cy0mJ9Si-3AtpbTnJoLN7HacnrkCYU9KtsA.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=ZzKK6--606wQ7kNvwG0JE66&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ4NzEyODg2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxMSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8a25496d33d1fd06&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENEU0NDY0MDA0MTQ0N0E0OEYzMkQwNTgyNTk2RTY1N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDQUNEOTM1REREODRBRTFCMUU2NjIxQTcxRjQ5QzAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo0rXnzNLJPxUCKAJDMywXQDpMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsJl8WNMJsoi6lNTVsXxrmVJV7A98kuzSFx2ORDJankWCDgiyw7IMDnbeFL46T__9I484Hf94RGvWi29izNQf5MeMUf9IDDOoWFx5LW2L6tpzOPn-KtVWAyuzBLQEqOD84x&oh=00_AQb8GrVbpICW8idrDc712TxIpJM3bXmgBt7p_zS1DLisyQ&oe=6B35D664",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNJX-IzzKgWV6DdOqoBVgcj0650Jvm1xoE0LCpN0Y2HiJe8qrFWccx-v1D3mOFhawV8cy0mJ9Si-3AtpbTnJoLN7HacnrkCYU9KtsA.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=ZzKK6--606wQ7kNvwHvBM7V&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4OTQ4NzEyODg2ODk4NDQsImFzc2V0X2FnZV9kYXlzIjoxMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8a25496d33d1fd06&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENEU0NDY0MDA0MTQ0N0E0OEYzMkQwNTgyNTk2RTY1N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDQUNEOTM1REREODRBRTFCMUU2NjIxQTcxRjQ5QzAwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo0rXnzNLJPxUCKAJDMywXQDpMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VL-pBRr48n9vY-rV3WygbKqQhttUff1gg6HsKHUztPF7q7brIUK8dud9sBzVsKROzZP2MKXCCrRmCSEoJ9CF5Qdes5c92Jzz6bYm1x6MOgnE9ygAXffu78DPMuuLDdbHotLK&oh=00_AQbEo22PvdsxYwhegeIhe6ZLQphOu28ij8lR25MAUdbZrw&oe=6B376024",
       "metrics": {
-        "reach": 37,
+        "reach": 39,
         "engagement": 5,
         "saves": 0,
         "shares": 0,
-        "views": 56,
+        "views": 58,
         "likes": 5,
         "comments": 0,
         "follows": null
@@ -1563,13 +1564,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente montando a semana inteira com essa blusa e o que já tem no armário. Blusa tomara-que-caia e bordado de cereja. E sabe o que mais? Sobreposição estilo bata. É atacado direto da VIVIANE Dimas, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a VIVIANE Dimas no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/p/DhLTAhdG-gC/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/963813451_17895262335689844_494674436421412596_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ea73u1IppmkQ7kNvwEbmsqo&_nc_oc=AdpTt-IAt-uM4BoCSGmdK3OViWO-F5koipwpcjPaMZp8nACCcPDef5XJWvUixR_3AV0&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQaOTr9MW7FEcT9qGaJMiWYsWgTk_m6lKXMebbFexGLNBQ&oe=6B39B581",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/963813451_17895262335689844_494674436421412596_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ea73u1IppmkQ7kNvwEoA7co&_nc_oc=AdqrNeVTAp84Ze7NswQ4QZewnoTJEwu6CrY8CMj_-AtyXBq16ptqIe-2BBUQBNKMoBQ&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYXeFTxE5d-mHSiWtzc65WjyF6WAfrelfjTLKxt31a4Tw&oe=6B3B7781",
       "metrics": {
-        "reach": 37,
+        "reach": 38,
         "engagement": 1,
         "saves": 0,
         "shares": 0,
-        "views": 96,
+        "views": 97,
         "likes": 1,
         "comments": 0,
         "follows": null
@@ -1580,13 +1581,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente montando a semana inteira com essa blusa e o que já tem no armário. Gola V reta. E o detalhe? Manga larga com barra dobrada. É atacado direto da Majula, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Majula no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/p/DhLTE3rG_0m/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/958298402_17895262494689844_4400230020203534512_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=nliILrwuz1UQ7kNvwEcU9vN&_nc_oc=AdoDtKnHV77IQYm3dYMu54p3A5oOCbtOCqQtGmgGRHCk7sIIxNwixOTVvBv3aq_dt3Q&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb8RyFKW0N8tklVj73syT0_e7UzzbTuiGnQn71_MIN2Hg&oe=6B39C0D8",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/958298402_17895262494689844_4400230020203534512_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Eq_mD_3VmLsQ7kNvwHmxSjT&_nc_oc=AdowjAoeWBW94WFv60f7Iom2px7hmb_KUSZg1sHhh3Ihnxkae9u-84EKVqSQiHiQhmc&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQbMZiH3iAyy19kT7K48hKAbBlhjtxYnv-wHwElRmKUlbw&oe=6B3B4A98",
       "metrics": {
-        "reach": 74,
-        "engagement": 3,
-        "saves": 0,
+        "reach": 81,
+        "engagement": 4,
+        "saves": 1,
         "shares": 0,
-        "views": 187,
+        "views": 204,
         "likes": 3,
         "comments": 0,
         "follows": null
@@ -1597,13 +1598,13 @@
       "type": "REELS",
       "caption": "Imagina sua cliente montando a semana inteira com essa blusa e o que já tem no armário. Gola V reta. E o detalhe? Manga larga com barra dobrada. É atacado direto da Majula, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Majula no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/reel/DhL34G1qNnG/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMcItyW7nE2-A-iyivBTcgtj-QJWHHnwO4hIN7XfaJNLDitwBOIHoaA7EeVPt3yxxHEr8YEnNs-e9FkJRHjE-YOIcXTMVezScRhBeU.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=_1jcQiMzSfoQ7kNvwGrPesl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUwNDQ1NjIwMTYzNzUxNSwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d390aed89396d5a4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NjFBRjk1OUJERUY0REVCOEU3MjZCQkFCNzIxNTRERV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGQUEwOEJBMTlDQzQzM0U4RTExRDIwMEI0RjFDQzI5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWutSX8JKsBRUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJbLKjna0btWgbvk0f9WgCtpVxTfyIcVqA39Hju72TQXm_OGDOWac0TbVdjBF7RnEUxYgxyZgjIK5fzGJLd0Dlari9v9wu840AbT6b0b9zwdP521FQueCAO6RjBbVLwL_Ilw&oh=00_AQbYhzPITNM_GuyfYz4XeKs0b6rmfeJxsLWCZFZkTTPrTw&oe=6B35CB04",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQMcItyW7nE2-A-iyivBTcgtj-QJWHHnwO4hIN7XfaJNLDitwBOIHoaA7EeVPt3yxxHEr8YEnNs-e9FkJRHjE-YOIcXTMVezScRhBeU.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=_1jcQiMzSfoQ7kNvwE3ARHp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUwNDQ1NjIwMTYzNzUxNSwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d390aed89396d5a4&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NjFBRjk1OUJERUY0REVCOEU3MjZCQkFCNzIxNTRERV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGQUEwOEJBMTlDQzQzM0U4RTExRDIwMEI0RjFDQzI5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaWutSX8JKsBRUCKAJDMywXQDpEGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VC8i-04PFQXgiynFSdk0aVon1L-wWkgJZb5bPwNUCdBhPiITeaTKoVopN1sQkHvWsttpzKf0K0f8_9u46D0Ch1eWOOWR2zjyvrtA8n4NS3i5AdQmsNStg_mZNDrxA-bFhf4k&oh=00_AQYAUCNW6dlO9E3jL9mGg4XWGAF8OHMwv-73wCW-TyC7eQ&oe=6B3754C4",
       "metrics": {
-        "reach": 36,
-        "engagement": 3,
-        "saves": 0,
+        "reach": 41,
+        "engagement": 4,
+        "saves": 1,
         "shares": 0,
-        "views": 75,
+        "views": 80,
         "likes": 3,
         "comments": 0,
         "follows": null
@@ -1614,13 +1615,13 @@
       "type": "REELS",
       "caption": "Imagina sua cliente montando a semana inteira com essa blusa e o que já tem no armário. Blusa tomara-que-caia e bordado de cereja. E sabe o que mais? Sobreposição estilo bata. É atacado direto da VIVIANE Dimas, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a VIVIANE Dimas no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/reel/DhL3-kxxz4r/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLSxQ4dUWdUaKwj_15Qwd8fK5tPGby9kO66O3CKkFA66xd7Pg32RfhhmfgkVIe4lJNSYqEt6m6h16kBYl7yfFWdPylAr_e_eoU8ZU.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=9UeR8a-OkW8Q7kNvwEkD76G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYyNzgwOTAxNjAzMjExNSwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=cdb13cf21d763582&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNUM4Q0U1OTZFN0Y0NTU5QTM0NkQ5NjBDQjk4NjQwRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAzRDg0RDY3RDk1MjQ4QjlBMzVGMUM0MzBBQzUzNEFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmrc2i-p7kBRUCKAJDMywXQDo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMqtzTBFL2hTcnA_k-drKFsjT3s8fdjX1whjQVdTBnS7T7AD3Y_fYAY0JPhNfoNX_Ts8v6vnHiGXaql1FqPyXcMm6Lw19DSXDA80pz6ZNv_tdWlWgxy5iNIowG0uMv3MmUXI&oh=00_AQbvJypEUGVYyI1JTIaAnMmN6PYN-YgFLPlLwwL6m3_qYQ&oe=6B35EF94",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLSxQ4dUWdUaKwj_15Qwd8fK5tPGby9kO66O3CKkFA66xd7Pg32RfhhmfgkVIe4lJNSYqEt6m6h16kBYl7yfFWdPylAr_e_eoU8ZU.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=_XFQRiIMUwsQ7kNvwEzOzjl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYyNzgwOTAxNjAzMjExNSwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=cdb13cf21d763582&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNUM4Q0U1OTZFN0Y0NTU5QTM0NkQ5NjBDQjk4NjQwRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAzRDg0RDY3RDk1MjQ4QjlBMzVGMUM0MzBBQzUzNEFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmrc2i-p7kBRUCKAJDMywXQDo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VAZXT_5DEDfAhDRIELZPIFG__O_j1eI4pdM6Fo9hB2cXflnWGAzcElFCOVYgqpLWMbso4RjcxTQ6GMMNoxiIZ3B7Pj7j8BvparYWOCuKsr2cFKeBgQgTGGHTMXV5ao1bcECY&oh=00_AQaHOn8pj_WFtDAHg2UTECAJLW5yYimYNnMpwc8p7sZ77w&oe=6B377954",
       "metrics": {
-        "reach": 46,
+        "reach": 49,
         "engagement": 7,
         "saves": 0,
         "shares": 0,
-        "views": 74,
+        "views": 76,
         "likes": 7,
         "comments": 0,
         "follows": null
@@ -1631,13 +1632,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "O Circuito de Compras agora cabe na palma da sua mão 💜\n\nNa Vitrine Digital da MayaApp você acompanha as Novidades do Brás, com publicações das lojas todos os dias.\n\n🔎 Procure a peça e veja quem vende no CDC\n📍 Saiba o piso, o corredor e o número da loja antes de sair de casa\n💬 Fale direto com o lojista pelo WhatsApp\n\nLojista, essa vitrine pode ser a sua. Quem compra no CDC já procura lojas na MayaApp, e você ativa a sua em 3 etapas: comece pela cor e pelo nome da sua loja.\n\n👉 Acesse a MayaApp pelo link na bio.\n\nNinguém mais vende sozinho.\n\n#MayaAppCDC #CircuitoDeCompras #Brás #ModaBrás #VitrineDigital #Lojistas",
       "permalink": "https://www.instagram.com/p/DhOTF2WkpzE/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/946702318_17895535248689844_3908113830326076736_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_ONYQb3BZ7gQ7kNvwGqje0-&_nc_oc=Adp-HDk_XgFHFlqO9awrTgfm4esSzVo8H_mJBtSlbvJlSfBTmDtPYBIP_ePg8iQL_Zc&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZDRy4XUxSgng01LoUjP4s-uhpBC2gu4rqGuU7vg83d5g&oe=6B39D4B2",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/946702318_17895535248689844_3908113830326076736_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=_ONYQb3BZ7gQ7kNvwHs7Zzi&_nc_oc=Adq-wughKWBDdYp6wAr7mNYoBbcLyH_MPsEz9AADucmlGJ05ZrGkvdK4hmbd7VyOX5Y&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZHh1uxJgLI1owwj0TTKNjgRfCior_MSYeauwoBzNBDQA&oe=6B3B5E72",
       "metrics": {
-        "reach": 1071,
+        "reach": 1126,
         "engagement": 18,
         "saves": 0,
         "shares": 1,
-        "views": 2321,
+        "views": 2406,
         "likes": 17,
         "comments": 0,
         "follows": 1
@@ -1648,13 +1649,13 @@
       "type": "REELS",
       "caption": "Imagina sua cliente escolhendo pelo estilo que ama, com a tendência chegando no tamanho dela. Estampa floral miúda. E o detalhe? Alças finas reguláveis. É atacado direto da 404 Not Basic. Veja na Vitrine do MayaApp e chame a 404 Not Basic no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/reel/DhWLXNRM0Pe/",
-      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOcr6vZftNuIjDDa1OnwrY11qX2sv3JRt22aBt0ZC6YrQFN-fyoQIMsPVunylhbBZVIOfdmtSfc7X3QMi7o-wTVDgW1hjVg99Z6d0s.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=XfnkofEmCN0Q7kNvwHjNSYf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTIwODgxNjczNDk2MDE4MCwiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99f6c94ac4aa11e9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjcwMEI2REQ3N0E0QzAxOEEyMzQyMzlBRDgwREJGNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5MTVFQ0Q0RTFDNDQ4QkY4RDU1REI1M0I0NDYwRTc3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo6K_BstqlBBUCKAJDMywXQDiiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEtzMIH4q72afw0O0zPUzXq8OjYnwLlBVk8FJ9gDWFNa7muqkzPmvQjKDLqxprm0OQ9jp-vkfcrlCoPPk3glYa-ULYie861K9Qwic9n31cW9hrZZkaYsTpm5OeQ7s87cAVj_&oh=00_AQb4V5JSha17ffxgx_fi7oo4anWXO0BkCQ2w-mg9p-mJ1A&oe=6B35E375",
+      "media_url": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQOcr6vZftNuIjDDa1OnwrY11qX2sv3JRt22aBt0ZC6YrQFN-fyoQIMsPVunylhbBZVIOfdmtSfc7X3QMi7o-wTVDgW1hjVg99Z6d0s.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=Scs1g_3vgYYQ7kNvwF2dpRx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTIwODgxNjczNDk2MDE4MCwiYXNzZXRfYWdlX2RheXMiOjYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=99f6c94ac4aa11e9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjcwMEI2REQ3N0E0QzAxOEEyMzQyMzlBRDgwREJGNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5MTVFQ0Q0RTFDNDQ4QkY4RDU1REI1M0I0NDYwRTc3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbo6K_BstqlBBUCKAJDMywXQDiiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFevpNXtMUBXl1rwkzLqrYXQkJ_Nt-SaUE03RvemDfjCpkPt2dn3G7IrlSJVlx8JiWqd3QPH6cuuRFOc8OUGypnUgxmBS1zg_N72VD9-g3QpoMn8KXL-n2bExPyNsbxjyB_u&oh=00_AQY0U9K5_mftC5yEThMrjZshNVxVY5_qYkTZR46Vcdmc4w&oe=6B376D35",
       "metrics": {
-        "reach": 37,
+        "reach": 40,
         "engagement": 4,
         "saves": 0,
         "shares": 0,
-        "views": 59,
+        "views": 63,
         "likes": 4,
         "comments": 0,
         "follows": null
@@ -1665,13 +1666,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente escolhendo pelo estilo que ama, com a tendência chegando no tamanho dela. Estampa floral miúda. E o detalhe? Alças finas reguláveis. É atacado direto da 404 Not Basic. Veja na Vitrine do MayaApp e chame a 404 Not Basic no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/p/Dhau-RfFtCP/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958155440_17896333968689844_5993802843947383665_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HBg-7OeDdIkQ7kNvwHdCEIE&_nc_oc=Adqht01URfV1xQ6qPF-KMwiC08a8qwQ7gbJ9fuOhApZFNFoaZk1QcpV4XezLAYGj3Rc&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYDeHlGXxOXM3nEE9UsFXrWAT3veRXUKn6iyALdvsIBOw&oe=6B39B7A9",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958155440_17896333968689844_5993802843947383665_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HBg-7OeDdIkQ7kNvwEFv2q9&_nc_oc=Adr4WesMwCuSBeWvYpkyYQRRq3xOUSyKP71X1K6o4A1f2ZkS62Rih5PCQcUI-NErMvs&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYjru2I1Xkoq5-2ZTjGrd5Y3PBNNk2pslEpWquKFWsHYQ&oe=6B3B79A9",
       "metrics": {
-        "reach": 42,
+        "reach": 47,
         "engagement": 2,
         "saves": 0,
         "shares": 0,
-        "views": 107,
+        "views": 116,
         "likes": 2,
         "comments": 0,
         "follows": null
@@ -1682,13 +1683,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente treinando de manhã e indo pro café no mesmo look, linda e confortável. Faixa larga embaixo e cinza liso. E o detalhe? Alças cruzadas nas costas. É atacado direto da Curini Beach, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Curini Beach no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/p/DhdUUkPFglZ/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/958911651_17896499481689844_7456629002763829945_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=I4QdsiOEibIQ7kNvwFwezNq&_nc_oc=Adru2C8djoP31J0KOnQVSh7sGSBpeuMs-DXHZZY02d6VCiN3Ql1wbs9nDXeeJXbC1C8&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYTQh55ot0l8mtiBvtpEDoy97uDkR_s3iIVQXq3NUkiBg&oe=6B39EBAA",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/958911651_17896499481689844_7456629002763829945_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=I4QdsiOEibIQ7kNvwGtOsag&_nc_oc=Adplpqi2koeBEYBZNf_0Mwqxf17zSFvTCzl1MM7REjfYIU7F5qrY8QHhlMM2ROsXaJc&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQb6SWpurlaGoySW_ck1sUYuE1ySZNbzdsMshnP9Ch9fMA&oe=6B3B756A",
       "metrics": {
-        "reach": 27,
+        "reach": 39,
         "engagement": 5,
         "saves": 0,
         "shares": 0,
-        "views": 56,
+        "views": 80,
         "likes": 4,
         "comments": 0,
         "follows": null
@@ -1699,13 +1700,13 @@
       "type": "CAROUSEL_ALBUM",
       "caption": "Imagina sua cliente contando os dias pras férias, com esse biquíni já na mala. Alças finas com miçangas e top tomara-que-caia franzido. E o melhor? Amarração nas costas. É atacado direto da Fanny, pra abastecer antes do verão. Veja na Vitrine do MayaApp e chame a Fanny no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/p/DhdUaZPFi11/",
-      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958608128_17896499610689844_8906584472635729580_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=lcMIJOi1itoQ7kNvwG208XG&_nc_oc=AdrdxFZN0nhXpOIn6wIk3eRZUdWSi-V6Gs_gOTufvOysIpeUp_Y54oHs1hH_XwDOndw&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=krT-1MzMq_79c3riTYxPVg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQZ3aXbxYEjZ-ph2QVHBd6KqAc559FFtZmdxbQvK_-HznQ&oe=6B39D2B5",
+      "media_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958608128_17896499610689844_8906584472635729580_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=plUhvu4YVvkQ7kNvwEfux-2&_nc_oc=Adq6e1rQJz34PD9lzwTzTqPtO4JwmbbVJedqRjnNFRYlOA2m7LPrunuJAFpIxND4hT0&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pCuz28iGSamH0i3InEsHYg&_nc_ct=FQQlFBUKLDwVChUCAAAA&oh=00_AQYBptQmNawW601uYCPHqQ4kOsvsnKFFqEV3LEQyoj2-PQ&oe=6B3B5C75",
       "metrics": {
-        "reach": 46,
+        "reach": 55,
         "engagement": 3,
         "saves": 0,
         "shares": 0,
-        "views": 114,
+        "views": 126,
         "likes": 2,
         "comments": 0,
         "follows": null
@@ -1716,13 +1717,13 @@
       "type": "REELS",
       "caption": "Imagina sua cliente treinando de manhã e indo pro café no mesmo look, linda e confortável. Faixa larga embaixo e cinza liso. E o detalhe? Alças cruzadas nas costas. É atacado direto da Curini Beach, com mais modelos pra montar a sua arara. Veja na Vitrine do MayaApp e chame a Curini Beach no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/reel/Dhd6UiZhDlA/",
-      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMAuzlLS8g4HDNW_9WgnK8YgLFv2XX4z90k-LHyL4T2DylDeluU4UEkgkalYO4qy6bm2N-3YNmPfgOf5N_Dh1lT1AUmjnlyxVkYBg4.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=HugPhFz_lR4Q7kNvwHGA7SK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxNDQ0ODI1MDM3MDc0NCwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=245068e871341b18&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83M0FEQjY0Q0VCQkE0MjUxOEUyNTA2MDdCMkQ4RDQ4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzNzlDNjJGQjlCMzQxRkM4ODI2QzYyMThGOTBFODlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbw6pfvgtKLBhUCKAJDMywXQDru2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VPmBFS_fg6RkiUa82Q2MXzxGPofHM6lKRHRHTqqCg_gsPchrmJN-hrKo5vbQgJM4GeKT4HIKkzwj_M1Q-9lsxFUqZ4jsgIMk7uNnRfICyMupFQOaFMmudPhtIbS4tgW9xM2a&oh=00_AQZx5f0gPzU-dpXWlFNKa6UnPMxiDseXew8eYu7A_9CuIg&oe=6B35EC54",
+      "media_url": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQMAuzlLS8g4HDNW_9WgnK8YgLFv2XX4z90k-LHyL4T2DylDeluU4UEkgkalYO4qy6bm2N-3YNmPfgOf5N_Dh1lT1AUmjnlyxVkYBg4.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=HugPhFz_lR4Q7kNvwHeK-Au&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxNDQ0ODI1MDM3MDc0NCwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=245068e871341b18&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83M0FEQjY0Q0VCQkE0MjUxOEUyNTA2MDdCMkQ4RDQ4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzIzNzlDNjJGQjlCMzQxRkM4ODI2QzYyMThGOTBFODlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbw6pfvgtKLBhUCKAJDMywXQDru2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VGG6kqafXZTL38xzkG6MEvnDsCjcvgcq6aaMP-UMn1ORsx2vKTkoAuzi-LXbep3WhlBllSJ9GcimX43w5sVF-2Hir8Uh1_XawWHVCToToo0eb02KdQv8DcWqxE2Pfxkcn00j&oh=00_AQZejRQrw-KB1-zncFp6xivSPT31CnjQEjD9QUeeLo1Q1Q&oe=6B377614",
       "metrics": {
-        "reach": 40,
+        "reach": 50,
         "engagement": 3,
         "saves": 0,
         "shares": 0,
-        "views": 48,
+        "views": 61,
         "likes": 2,
         "comments": 0,
         "follows": null
@@ -1733,14 +1734,14 @@
       "type": "REELS",
       "caption": "Imagina sua cliente contando os dias pras férias, com esse biquíni já na mala. Alças finas com miçangas e top tomara-que-caia franzido. E o melhor? Amarração nas costas. É atacado direto da Fanny, pra abastecer antes do verão. Veja na Vitrine do MayaApp e chame a Fanny no WhatsApp. Fotos feitas a partir da peça real da loja; modelo e cenário criados por IA.\n\nConteúdo feito com IA a partir das fotos reais da loja.",
       "permalink": "https://www.instagram.com/reel/Dhd6afRTr6f/",
-      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNMLL4Tm7QIifSWgCYjQ_Akva0miHmzLs1OKmqJAUC2rORn3tRrrm-9EYJNuW8iesf3VWX6Kem16FpCSa1KYzMhMUv75OL0L3TBJJg.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=BWJje2dCk7UQ7kNvwGCNsGz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2Mjc1ODE2ODExMzkxMiwiYXNzZXRfYWdlX2RheXMiOjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6132cf9b4ccf39d7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzNFRDU5NUI2REQ0MTY1OEEwNzM3OTNGNUZCMjk4OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzgwMTg5RUY2Rjk3NzRCQ0Y4NTlCRUI4RDlFMzM5QjFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwy83u5YrPBhUCKAJDMywXQDpVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=krT-1MzMq_79c3riTYxPVg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBccdqvT5AElqsYMUXnBH3iXFuzRoxPwhiHisCiYmmGZWUS-Le9gMfKwJLyVc8FRZj5-WpO9u-TxLZXhIPV1KROpUuZgugfE0Hue3JVRQE-Z9-dr8IXCqR7LVm8B--ZzhsY9&oh=00_AQbTXTNzPiClRz6pdzQX3mSyQ0xbdk4c0EWCuTps4e2WPg&oe=6B35E293",
+      "media_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNMLL4Tm7QIifSWgCYjQ_Akva0miHmzLs1OKmqJAUC2rORn3tRrrm-9EYJNuW8iesf3VWX6Kem16FpCSa1KYzMhMUv75OL0L3TBJJg.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=BWJje2dCk7UQ7kNvwEHT74w&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2Mjc1ODE2ODExMzkxMiwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6132cf9b4ccf39d7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzNFRDU5NUI2REQ0MTY1OEEwNzM3OTNGNUZCMjk4OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzgwMTg5RUY2Rjk3NzRCQ0Y4NTlCRUI4RDlFMzM5QjFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbwy83u5YrPBhUCKAJDMywXQDpVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pCuz28iGSamH0i3InEsHYg&edm=AFF3FJ0EAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFWqRq_vIQ_lkGyUy_1IRPQlV35lJgM4ZIfm_KGQw0DqqcJpT01vhnTM0CdlJDTSvGHsFrnjSRVnrRWcRlKoWTnzjRE6U4feU9yRBFa1Ym1CWTyXaQ6tFSymY1jBP9YAR7fY&oh=00_AQav5GJh_AiQCfIWdaM-UUXueAsXkHzrKfuEa5zscVwKAQ&oe=6B376C53",
       "metrics": {
-        "reach": 51,
-        "engagement": 7,
+        "reach": 70,
+        "engagement": 9,
         "saves": 0,
         "shares": 1,
-        "views": 96,
-        "likes": 5,
+        "views": 125,
+        "likes": 7,
         "comments": 0,
         "follows": null
       }
@@ -1751,7 +1752,7 @@
     "gender": [
       {
         "name": "F",
-        "size": 679
+        "size": 683
       },
       {
         "name": "M",
@@ -1759,7 +1760,7 @@
       },
       {
         "name": "U",
-        "size": 108
+        "size": 111
       }
     ],
     "age": [
@@ -1769,11 +1770,11 @@
       },
       {
         "name": "18-24",
-        "size": 35
+        "size": 36
       },
       {
         "name": "25-34",
-        "size": 197
+        "size": 198
       },
       {
         "name": "35-44",
@@ -1785,17 +1786,17 @@
       },
       {
         "name": "55-64",
-        "size": 90
+        "size": 93
       },
       {
         "name": "65+",
-        "size": 19
+        "size": 21
       }
     ],
     "cities": [
       {
         "name": "São Paulo, São Paulo (state)",
-        "size": 224
+        "size": 223
       },
       {
         "name": "Rio de Janeiro, Rio de Janeiro (state)",
@@ -1807,11 +1808,11 @@
       },
       {
         "name": "Salvador, Bahia",
-        "size": 17
+        "size": 19
       },
       {
         "name": "Santo André, São Paulo (state)",
-        "size": 12
+        "size": 13
       },
       {
         "name": "Manaus, Amazonas",
@@ -1823,7 +1824,7 @@
       },
       {
         "name": "Itaquaquecetuba, São Paulo (state)",
-        "size": 10
+        "size": 9
       },
       {
         "name": "Nova Iguaçu, Rio de Janeiro (state)",
@@ -1831,13 +1832,13 @@
       },
       {
         "name": "Curitiba, Paraná",
-        "size": 8
+        "size": 7
       }
     ],
     "countries": [
       {
         "name": "BR",
-        "size": 913
+        "size": 920
       },
       {
         "name": "PT",
@@ -1877,6 +1878,6 @@
       }
     ],
     "min_followers_required": 100,
-    "current_followers": 932
+    "current_followers": 938
   }
 }
